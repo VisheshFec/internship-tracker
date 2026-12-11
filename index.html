@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internship Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Internship Tracker</h1>
+
+    <form id="add-form">
+      <input type="text" id="company" placeholder="Company" required>
+      <input type="text" id="role" placeholder="Role" required>
+      <input type="date" id="deadline">
+      <select id="status">
+        <option value="Wishlist">Wishlist</option>
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Offer">Offer</option>
+        <option value="Rejected">Rejected</option>
+      </select>
+      <button type="submit" id="submit-btn">Add</button>
+    </form>
+
+    <div class="list-header">
+  <h2>Applications</h2>
+  <select id="filter">
+    <option value="All">All</option>
+    <option value="Wishlist">Wishlist</option>
+    <option value="Applied">Applied</option>
+    <option value="Interview">Interview</option>
+    <option value="Offer">Offer</option>
+    <option value="Rejected">Rejected</option>
+  </select>
+</div>
+    <ul id="app-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
